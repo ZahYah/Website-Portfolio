@@ -45,7 +45,7 @@ export function ContactSection() {
           transition={{ duration: 0.6 }}
           className="lg:col-span-2 space-y-8"
         >
-          <div>
+          <div className="text-center">
             <h3 className="text-2xl font-bold text-[var(--text-primary)] mb-4">
               Contact Information
             </h3>
@@ -76,7 +76,7 @@ export function ContactSection() {
             })}
           </div>
 
-          <div>
+          <div className="text-center">
             <h4 className="text-lg font-bold text-[var(--text-primary)] mb-4">
               Follow Me
             </h4>
@@ -92,7 +92,7 @@ export function ContactSection() {
           transition={{ duration: 0.6 }}
           className="lg:col-span-3"
         >
-          <div className="bg-[var(--card-bg)] border border-[var(--card-border)] rounded-2xl p-6 sm:p-8">
+          <div className="bg-[var(--card-bg)] border border-[var(--card-border)] rounded-2xl p-6 sm:p-8 text-center">
             <h3 className="text-xl font-bold text-[var(--text-primary)] mb-6">
               Send a Message
             </h3>

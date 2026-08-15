@@ -60,7 +60,7 @@ const featuredRepos = [
 export function GitHubSection() {
   return (
     <SectionWrapper id="github" className="bg-[var(--bg-secondary)]">
-      <div className="text-center mb-12 sm:mb-16">
+      <div className="text-center mb-12 sm:mb-16 pt-0">
         <motion.span
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -83,7 +83,7 @@ export function GitHubSection() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ delay: 0.2 }}
-          className="text-lg text-[var(--text-secondary)] max-w-2xl mx-auto"
+          className="text-lg text-[var(--text-secondary)] max-w-2xl mx-auto text-center"
         >
           Explore my code, contributions, and open-source projects. I'm always building 
           something new and sharing my work with the community.

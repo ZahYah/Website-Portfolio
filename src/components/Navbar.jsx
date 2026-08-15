@@ -71,8 +71,8 @@ export function Navbar({ theme, toggleTheme }) {
         initial={{ y: -100 }}
         animate={{ y: 0 }}
         transition={{ duration: 0.5, ease: 'easeOut' }}
-        className={`fixed top-0 left-0 right-0 z-50 py-3 sm:py-4 transition-all duration-300 bg-[var(--bg)] ${
-          isScrolled ? 'shadow-lg border-b border-[var(--border)]' : 'shadow-none'
+        className={`fixed top-0 left-0 right-0 z-50 py-3 sm:py-4 transition-all duration-300 bg-[var(--bg)] shadow-md ${
+          isScrolled ? 'shadow-xl border-b border-[var(--border)]' : ''
         }`}
       >
         <div className="container-custom section-padding px-4 sm:px-6 lg:px-8">

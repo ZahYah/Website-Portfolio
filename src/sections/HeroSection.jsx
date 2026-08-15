@@ -57,7 +57,7 @@ export function HeroSection() {
               initial={{ opacity: 0, y: 30 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.3 }}
-              className="flex flex-wrap gap-4 mb-12"
+              className="flex flex-wrap gap-7 mb-12 mt-3 ml-10"
             >
               <button
                 onClick={() => handleScroll('#projects')}

@@ -7,7 +7,7 @@ export function Footer() {
 
   return (
     <footer className="border-t border-[var(--border)] bg-[var(--bg-secondary)]">
-      <div className="container-custom section-padding py-12">
+      <div className="container-custom section-padding py-12 px-8">
         <div className="flex flex-col md:flex-row items-center justify-between gap-6">
           {/* Brand */}
           <div className="text-center md:text-left">

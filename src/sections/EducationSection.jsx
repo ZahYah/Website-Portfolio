@@ -14,8 +14,8 @@ export function EducationSection() {
 
       <div className="grid lg:grid-cols-2 gap-8 lg:gap-12">
         {/* Education Cards */}
-        <div className="space-y-6">
-          <h3 className="text-xl font-bold text-[var(--text-primary)] flex items-center gap-2">
+        <div className="space-y-6 text-center">
+          <h3 className="text-xl font-bold text-[var(--text-primary)] flex items-center justify-center gap-2">
             <GraduationCap className="w-5 h-5 text-[var(--accent)]" />
             Education
           </h3>
@@ -73,8 +73,8 @@ export function EducationSection() {
         </div>
 
         {/* Certifications */}
-        <div className="space-y-6">
-          <h3 className="text-xl font-bold text-[var(--text-primary)] flex items-center gap-2">
+        <div className="space-y-6 text-center">
+          <h3 className="text-xl font-bold text-[var(--text-primary)] flex items-center justify-center gap-2">
             <Award className="w-5 h-5 text-[var(--accent)]" />
             Certifications
           </h3>

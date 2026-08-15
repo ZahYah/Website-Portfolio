@@ -18,7 +18,7 @@ function App() {
     <div className="min-h-screen bg-[var(--bg-primary)] text-[var(--text-primary)] transition-colors duration-300">
       <Navbar theme={theme} toggleTheme={toggleTheme} />
       
-      <main>
+      <main className="pt-20 sm:pt-24 px-4 sm:px-6 lg:px-8">
         <HeroSection />
         <AboutSection />
         <SkillsSection />

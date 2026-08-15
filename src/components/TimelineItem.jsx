@@ -15,9 +15,6 @@ export function TimelineItem({ item, index, isLast }) {
         <div className="absolute left-[11px] sm:left-[15px] top-8 bottom-0 w-0.5 bg-[var(--border)]"></div>
       )}
 
-      {/* Timeline dot */}
-      <div className="absolute left-0 top-1.5 w-6 h-6 rounded-full border-4 border-[var(--bg-primary)] bg-[var(--accent)] shadow-lg shadow-[var(--accent)]/30"></div>
-
       {/* Content card */}
       <div className="bg-[var(--card-bg)] border border-[var(--card-border)] rounded-2xl p-6 card-hover">
         <div className="flex flex-wrap items-center gap-2 mb-3">

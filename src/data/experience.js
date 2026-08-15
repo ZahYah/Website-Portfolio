@@ -7,7 +7,6 @@ export const experiences = [
     type: "Internship",
     startDate: "Mar 2025",
     endDate: "Aug 2025",
-    current: true,
     description: [
       "Assisted in the development and testing of web applications, contributing to both frontend and backend tasks under supervision",
       "Participated in team projects, gaining hands-on experience with HTML, CSS, JavaScript, and React",

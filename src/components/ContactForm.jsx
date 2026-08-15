@@ -201,10 +201,6 @@ export function ContactForm() {
           </>
         )}
       </button>
-
-      <p className="text-xs text-center text-[var(--text-muted)]">
-        This form is currently for demo purposes. Connect to a backend to enable real messaging.
-      </p>
     </form>
   );
 }

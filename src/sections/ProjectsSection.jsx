@@ -68,7 +68,7 @@ export function ProjectsSection() {
         initial={{ opacity: 0, y: 20 }}
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true }}
-        className="mt-16 text-center"
+        className="text-center mt-4"
       >
         <a
           href="https://github.com/ZahYah"

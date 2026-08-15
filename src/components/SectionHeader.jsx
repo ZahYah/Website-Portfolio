@@ -19,7 +19,7 @@ export function SectionHeader({ subtitle, title, description, align = 'center' }
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true }}
         transition={{ duration: 0.5, delay: 0.1 }}
-        className="text-3xl sm:text-4xl lg:text-5xl font-bold text-[var(--text-primary)] mb-4"
+        className="text-3xl sm:text-4xl lg:text-5xl font-bold text-[var(--text-primary)] mb-4 text-center"
       >
         {title}
       </motion.h2>
@@ -29,7 +29,7 @@ export function SectionHeader({ subtitle, title, description, align = 'center' }
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.5, delay: 0.2 }}
-          className="text-lg text-[var(--text-secondary)] max-w-2xl mx-auto"
+          className="text-lg text-[var(--text-secondary)] max-w-2xl mx-auto text-center"
         >
           {description}
         </motion.p>

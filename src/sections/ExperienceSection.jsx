@@ -12,7 +12,7 @@ export function ExperienceSection() {
         description="My path in tech, from learning the fundamentals to gaining real-world experience in professional environments."
       />
 
-      <div className="max-w-3xl mx-auto">
+      <div className="max-w-3xl mx-auto pt-0">
         {experiences.map((exp, index) => (
           <TimelineItem
             key={exp.id}

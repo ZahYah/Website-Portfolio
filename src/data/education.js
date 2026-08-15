@@ -6,7 +6,6 @@ export const education = [
     location: "Ilorin, Nigeria",
     startDate: "2021",
     endDate: "2026",
-    current: true,
     description: "Comprehensive computer science education covering software engineering, data structures, algorithms, web development, and database management.",
     achievements: [
       "Strong foundation in programming fundamentals",
@@ -20,8 +19,15 @@ export const certifications = [
   {
     id: 1,
     name: "Frontend Development Certification",
-    issuer: "Online Learning Platform",
-    date: "2024",
+    issuer: "Udemy Online Learning Platform",
+    date: "2025",
+    url: "#"
+  },
+  {
+    id: 2,
+    name: "Frontend Development Certification",
+    issuer: "TS Academy",
+    date: "2026",
     url: "#"
   }
 ];
