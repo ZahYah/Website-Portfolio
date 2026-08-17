@@ -6,7 +6,7 @@ export const personalInfo = {
   phone: "+234 706 435 1341",
   github: "https://github.com/ZahYah",
   linkedin: "https://www.linkedin.com/in/isaiah-adebayo-441718378/",
-  resumeUrl: new URL("../../Adebayo_Isaiah_Resume.docx", window.location.origin).href,
+  resumeUrl: "/Adebayo_Isaiah_Resume.docx",
   availability: "Open to frontend opportunities",
   tagline: "Building fast, accessible and engaging digital experiences for the web.",
   about: `I am a passionate frontend developer with a strong foundation in modern web technologies. 
