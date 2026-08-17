@@ -8,7 +8,7 @@ export function TimelineItem({ item, index, isLast }) {
       whileInView={{ opacity: 1, x: 0 }}
       viewport={{ once: true }}
       transition={{ duration: 0.5, delay: index * 0.15 }}
-      className="relative pl-1 sm:pl-12 pb-12 last:pb-0"
+      className="relative pl-2 sm:pl-12 pb-12 last:pb-0"
     >
       {/* Timeline line */}
       {!isLast && (
