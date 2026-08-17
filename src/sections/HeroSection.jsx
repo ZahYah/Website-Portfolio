@@ -11,7 +11,7 @@ export function HeroSection() {
   };
 
   return (
-    <section className="relative min-h-screen flex items-center section-padding pt-20 overflow-hidden">
+   <section className="relative min-h-[65vh] flex items-top section-padding pt-3 sm:pt-5 overflow-hidden">
       {/* Background elements */}
       <div className="absolute inset-0 -z-10">
         <div className="absolute top-20 left-10 w-72 h-72 bg-[var(--accent)]/5 rounded-full blur-3xl"></div>
