@@ -118,6 +118,7 @@ export function Navbar({ theme, toggleTheme }) {
               <ThemeToggle theme={theme} toggleTheme={toggleTheme} />
               <a
                 href={personalInfo.resumeUrl}
+                download
                 className="flex items-center gap-2 px-4 py-2 rounded-lg text-sm font-medium border border-[var(--border)] text-[var(--text-primary)] hover:border-[var(--accent)] hover:text-[var(--accent)] transition-all"
               >
                 <Download size={16} />
@@ -174,6 +175,7 @@ export function Navbar({ theme, toggleTheme }) {
                 ))}
                 <motion.a
                   href={personalInfo.resumeUrl}
+                  download
                   initial={{ opacity: 0, x: -20 }}
                   animate={{ opacity: 1, x: 0 }}
                   transition={{ delay: navLinks.length * 0.05 }}

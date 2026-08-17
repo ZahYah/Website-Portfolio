@@ -75,6 +75,7 @@ export function HeroSection() {
               </button>
               <a
                 href={personalInfo.resumeUrl}
+                download
                 className="btn-secondary flex items-center gap-2"
               >
                 <Download size={18} />
